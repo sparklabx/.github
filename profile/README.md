@@ -1,39 +1,22 @@
 # SparkLabX
 
-**One platform for the entire data lifecycle — on your own infrastructure.**
+**Open-source solutions, one lab.** Data platforms, AI agent kits, developer tools and apps — self-hosted and permissively licensed.
 
-A unified, self-hosted data platform built on Apache Spark and open lakehouse
-standards: ingest, process, orchestrate, query, govern, and secure your data
-from a single workspace — no SaaS dependency, no vendor lock-in.
+## Data platforms
+- **[SparkLabX Notebook](https://github.com/sparklabx/sparklabx)** — self-hosted Spark notebooks (PySpark + Scala), per-user kernels, S3 isolation enforced by MinIO IAM, OAuth. Apache-2.0.
+- **[iceberg-migrate](https://github.com/sparklabx/iceberg-metadata-migration)** — rewrite Iceberg metadata paths after moving data to S3, no JVM. MIT.
+- **Nodus** — one pipeline spec, compiled for the engines you already run. *Coming soon.*
 
-![SparkLabX platform](https://raw.githubusercontent.com/sparklabx/.github/main/profile/platform.png)
+## AI agent kits
+- **[drawio-ai-kit](https://github.com/sparklabx/drawio-ai-kit)** — valid, consistently styled draw.io diagrams. MIT.
+- **[slide-ai-kit](https://github.com/sparklabx/slide-ai-kit)** — themed PowerPoint decks from a declarative spec. Apache-2.0.
+- **[design-ai-kit](https://github.com/sparklabx/design-ai-kit)** — marketing visuals built as re-runnable scripts. MIT.
 
-## The platform
+## Tools
+- **[lapt](https://github.com/sparklabx/lapt)** — install Debian/Ubuntu packages under your home directory, no sudo. MIT.
+- **jump-proxy**, **split-route** — macOS networking for restricted office networks. *Coming soon.*
 
-A running, production-grade workspace covering the full data lifecycle:
+## Apps
+- **Photobooth** — self-service photo booth kiosk with VietQR payment and printing. *Coming soon.*
 
-- **Data Ingestion** — land raw data from any source
-- **Workflows & Data Processing** — medallion pipelines (bronze → silver →
-  gold) with scheduling, backfill, and run history
-- **Notebooks & Query Engine** — interactive PySpark + Scala, ad-hoc SQL
-- **Data Catalog & Governance** — discover, document, and control your data
-- **Monitoring & Security Center** — observability and access control across everything
-
-## Open source
-
-We're open-sourcing the platform progressively. Available today:
-
-- **[sparklabx](https://github.com/sparklabx/sparklabx)** — Self-hosted,
-  multi-user Spark notebooks. Per-user kernel pods, MinIO IAM storage, OAuth.
-  One Helm install. Apache-2.0.
-
-The remaining modules run in the platform today; their source is being prepared
-for release.
-
-## Principles
-
-- **Self-hosted first** — your data never leaves your infrastructure.
-- **Open by default** — Apache Spark, open lakehouse formats, no lock-in.
-- **Production-ready** — multi-tenant, per-user isolation, built for real workloads.
-
-🌐 [sparklabx.com](https://sparklabx.com)
+🌐 [sparklabx.com](https://sparklabx.com) · ✉️ support@sparklabx.com
