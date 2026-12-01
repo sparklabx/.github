@@ -14,6 +14,7 @@
 
 ## Tools
 - **[lapt](https://github.com/sparklabx/lapt)** — install Debian/Ubuntu packages under your home directory, no sudo. MIT.
+- **[tbrowse](https://github.com/sparklabx/tbrowse)** — a web browser in your terminal, with images and real JavaScript (Rust, renders via Obscura). MIT.
 - **jump-proxy**, **split-route** — macOS networking for restricted office networks. *Coming soon.*
 
 ## Apps
